@@ -1,186 +1,192 @@
-# 💰 Cashglade
+# Cashglade
 
-**Learn to save, invest, and earn — before it costs you anything.**
+**Learn to save, invest, and earn before it costs you anything.**
 
-Cashglade is a practice ground for money skills. Trade a simulated market across stocks, crypto, commodities, forex, and futures, play short games that teach budgeting and business, and ask an AI coach whenever you're stuck. No real money, no real risk, real understanding.
+Cashglade is a financial education platform designed to help people develop real-world money skills through hands-on experience. Explore simulated markets, practice budgeting, learn about investing, play educational games, and get answers from an AI financial coach.
 
-🌐 **[Launch Cashglade](https://samiderin.github.io/CashGlade/)**
+No real money. No financial risk. Just learning through experience.
 
----
+Website: https://samiderin.github.io/CashGlade/
 
-## ✨ Features
+## Features
 
-### 📈 **Simulate**
-Trade across five asset classes with a live-moving simulated market:
-- **Stocks** (AAPL, TSLA, MSFT, AMZN, NVDA)
-- **Crypto** (BTC, ETH, SOL, DOGE)
-- **Commodities** (Gold, Silver, Oil, Natural Gas)
-- **Forex** (EUR/USD, GBP/USD, USD/JPY, AUD/USD)
-- **Futures** (S&P 500, Crude Oil, Gold, Corn)
+### Simulate
 
-Real TradingView charts embedded for each asset. Track your portfolio's cash, holdings value, total equity, and P&L in real time.
+Practice trading across five asset classes in a simulated market.
 
-### 🎮 **Play**
-Three educational mini-games that teach money habits:
+- Stocks: AAPL, TSLA, MSFT, AMZN, NVDA
+- Cryptocurrency: BTC, ETH, SOL, DOGE
+- Commodities: Gold, Silver, Oil, Natural Gas
+- Forex: EUR/USD, GBP/USD, USD/JPY, AUD/USD
+- Futures: S&P 500, Crude Oil, Gold, Corn
 
-1. **Budget Survivor** — Allocate your monthly income across rent, food, transport, fun, and savings. Survive 12 months of random life events while building your safety net.
+Explore TradingView charts and track your virtual cash, holdings, portfolio value, and profit or loss.
 
-2. **Lemonade Stand** — Run a tiny business for 10 days. Set your price and production volume, adjust for weather and demand, and learn the fundamentals of pricing and cost control.
+### Games
 
-3. **Compound Machine** — Visualize compound interest over decades. See how small monthly contributions grow exponentially with time and return rates.
+Learn financial concepts through three interactive games.
 
-### 🤖 **AI Coach**
-Ask your personal AI coach anything about money:
-- Explain financial terms ("What's the difference between a stock and a bond?")
-- Walk through scenarios
-- Get sanity checks on ideas
-- Get general financial education (not personalized financial advice)
+**Budget Survivor**
 
-### 📚 **Learn**
-Six core lessons to get you started:
+Manage monthly income across rent, food, transportation, entertainment, and savings. Navigate unexpected expenses over 12 months while building financial stability.
+
+**Lemonade Stand**
+
+Run a small business for 10 days. Set prices, manage production, respond to weather and customer demand, and learn about revenue, costs, and profitability.
+
+**Compound Machine**
+
+Explore compound interest and see how regular contributions, time, and different rates of return affect long-term growth.
+
+### AI Coach
+
+Get help understanding financial concepts and making sense of financial situations.
+
+- Understand financial terminology
+- Explore financial scenarios
+- Ask questions about investing and saving
+- Learn about different financial strategies
+- Receive educational explanations
+
+The AI Coach provides general financial education, not personalized financial advice.
+
+### Learn
+
+Explore six foundational financial lessons.
+
 - Why saving comes first
-- The quiet power of compound interest
-- Investing basics: what you're actually buying
-- Risk isn't the same across markets
-- Making more money: the other half of the equation
-- A simple budgeting rule to start with
+- The power of compound interest
+- Investing fundamentals
+- Understanding risk across financial markets
+- Increasing income and building wealth
+- Practical budgeting strategies
 
----
-
-## 🚀 Getting Started
+## Getting Started
 
 ### Visit Online
-No setup required — just open the live site:
-👉 **[cashglade.com](https://samiderin.github.io/CashGlade/)**
+
+Open Cashglade directly in your browser:
+
+https://samiderin.github.io/CashGlade/
+
+No installation is required.
 
 ### Run Locally
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/SamiDerin/CashGlade.git
-   cd CashGlade
-   ```
 
-2. Open `index.html` in your browser (no build step needed):
-   ```bash
-   open index.html
-   # or on Windows:
-   start index.html
-   ```
+Clone the repository:
 
-3. Or use a local server for best experience:
-   ```bash
-   # Python 3
-   python -m http.server 8000
-   # Python 2
-   python -m SimpleHTTPServer 8000
-   # Node (if you have http-server installed)
-   http-server
-   ```
+```bash
+git clone https://github.com/SamiDerin/CashGlade.git
+cd CashGlade
+```
 
-   Then visit `http://localhost:8000`
+Open index.html in your browser:
 
----
+```bash
+open index.html
+```
 
-## 📋 How to Use
+On Windows:
+
+```bash
+start index.html
+```
+
+Alternatively, start a local Python server:
+
+```bash
+python -m http.server 8000
+```
+
+Then visit http://localhost:8000.
+
+## How to Use
 
 ### Trading Simulator
-1. Navigate to the **Simulate** tab
-2. Choose an asset class (Stocks, Crypto, Commodities, Forex, Futures)
-3. Click **Trade** on any asset
-4. Enter quantity and click **Buy** or **Sell**
-5. Watch your portfolio stats update in real time
-6. Reset anytime with the **Reset portfolio** button
 
-**Tip:** Compare simulated prices with real TradingView charts on the right side to practice trading decisions.
+1. Open the Simulate section.
+2. Select an asset class.
+3. Choose an asset.
+4. Enter the quantity you want to buy or sell.
+5. Review your portfolio and track its performance.
+6. Reset your portfolio whenever you want to start again.
 
-### Playing Games
-1. Go to the **Games** tab
-2. Pick a game: Budget Survivor, Lemonade Stand, or Compound Machine
-3. Adjust sliders and make decisions
-4. Watch the outcomes and learn from results
-5. Restart anytime to try a different strategy
+### Educational Games
 
-### Asking the Coach
-1. Navigate to **AI Coach**
-2. Type your question (e.g., "How do I start investing?")
-3. Press Enter or click **Ask**
-4. Get instant, educational guidance
+1. Open the Games section.
+2. Select a game.
+3. Make decisions using the available controls.
+4. Observe how your decisions affect the results.
+5. Restart and experiment with different approaches.
 
----
+### AI Coach
 
-## 💾 Data & Privacy
+1. Open the AI Coach section.
+2. Enter a financial question.
+3. Submit your question.
+4. Review the explanation and ask follow-up questions.
 
-- **Portfolio data** is stored locally in your browser (localStorage)
-- **No account creation needed** — all data stays on your device
-- **AI Coach conversations** are sent to Anthropic's API for processing but not stored permanently
-- See `index.html` line 776 for the AI endpoint configuration
+## Data and Privacy
 
----
+- Portfolio information is stored locally in your browser using localStorage.
+- No account creation is required.
+- AI Coach messages are sent to Anthropic's API for processing.
+- Review the application's API configuration and privacy practices for further details.
 
-## 🛠 Tech Stack
+## Technology
 
-- **Frontend:** Vanilla HTML, CSS, JavaScript (single-file app)
-- **Charts:** SVG line charts (custom-drawn) + TradingView embedded widget
-- **AI:** Claude API via Anthropic
-- **Hosting:** GitHub Pages
+- Frontend: HTML, CSS, and JavaScript
+- Charts: Custom SVG charts and TradingView widgets
+- AI: Anthropic API
+- Hosting: GitHub Pages
 
----
+## Market Simulation
 
-## 📊 Market Simulation Details
+The simulated market uses a drift and random walk model.
 
-The simulated market uses a **drift + random walk model**:
-- Each asset has a base volatility (`vol`)
-- Prices update every 2.2 seconds
-- Changes are capped at 0 (no negative prices)
-- 30-day price history tracked for sparklines
-- Independent from real market prices (great for practice)
+- Asset prices update every 2.2 seconds.
+- Each asset has its own volatility setting.
+- Prices cannot fall below zero.
+- Historical price data is maintained for sparklines.
+- Simulated prices are independent of actual market prices.
 
----
+The simulator is designed for educational purposes and does not execute real trades.
 
-## 🎯 What You'll Learn
+## Learning Outcomes
 
-✅ How compound interest actually works  
-✅ Risk/return tradeoffs across asset classes  
-✅ Budgeting and allocation strategies  
-✅ Pricing and business fundamentals  
-✅ Trading mechanics (buy, sell, portfolio tracking)  
-✅ Real financial terminology  
+Cashglade helps users develop an understanding of:
 
-❌ **NOT** a substitute for licensed financial advice  
-❌ Real money is never involved  
+- Compound interest and long-term saving
+- Risk and potential returns
+- Budgeting and financial planning
+- Business pricing and profitability
+- Trading mechanics and portfolio management
+- Financial terminology and market concepts
 
----
+Cashglade is an educational platform, not a financial advisory service. No real money is involved in its simulations.
 
-## 🚧 Roadmap
+## Roadmap
 
-- [ ] Leaderboards (compare performance with other learners)
-- [ ] Achievements & badges
-- [ ] Portfolio export (CSV/PDF)
-- [ ] Mobile app version
-- [ ] Advanced game modes
-- [ ] Historical performance tracking
-- [ ] Multi-language support
+- Leaderboards
+- Achievements and badges
+- Portfolio exports in CSV and PDF formats
+- Mobile application
+- Additional educational games
+- Historical portfolio performance
+- Multi-language support
 
----
+## Contributing
 
-## 🤝 Contributing
+Suggestions, bug reports, and feature ideas are welcome. Open a GitHub issue or submit a pull request to contribute to the project.
 
-Found a bug? Have a feature idea? Open an issue or submit a pull request!
+## License
 
----
+This project is open source. Users are welcome to explore, modify, and learn from the code.
 
-## 📄 License
+## Contact
 
-This project is open source. Feel free to fork, modify, and learn.
+For bug reports, feature requests, or educational collaboration, use the GitHub repository's Issues and Discussions sections.
 
----
+**Cashglade**
 
-## 💬 Questions?
-
-- **Bug reports:** Open a GitHub issue
-- **Feature requests:** Start a discussion
-- **Use in your classroom?** Get in touch — we'd love to hear how you're using Cashglade to teach!
-
----
-
-**Cashglade** — a practice sandbox for money skills. Real understanding, zero risk. 🚀
+Financial education through practice and experience.
